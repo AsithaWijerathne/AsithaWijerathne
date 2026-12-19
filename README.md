@@ -85,16 +85,3 @@ var asitha = new Developer
 ![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=node.js&logoColor=white)
 
 </div>
-
----
-
-## `> github_metrics`
-
-<div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=AsithaWijerathne&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0f172a&title_color=38bdf8&icon_color=2dd4bf" alt="GitHub Stats" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=AsithaWijerathne&layout=compact&theme=tokyonight&hide_border=true&bg_color=0f172a&title_color=38bdf8" alt="Top Languages" />
-</div>
-
-<div align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=AsithaWijerathne&theme=tokyonight&hide_border=true&background=0f172a&ring=2dd4bf&fire=38bdf8&currStreakLabel=f8fafc" alt="GitHub Streak" />
-</div>
