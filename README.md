@@ -1,39 +1,29 @@
-# Asitha Wijerathne | Personal Portfolio
+<div align="center">
 
-A modern, responsive personal portfolio website built to showcase my journey as a Software Engineering Undergraduate. It bridges the gap between my skills in full-stack web development and native Android application development.
+# Hi 👋, I'm Asitha Wijerathne
 
-![Portfolio Preview](public/profile.jpg) ## 🚀 Live Demo
-[View Live Portfolio Here](https://your-portfolio-link.com) ## ✨ Key Features
+### A Software Engineering Undergraduate from Sri Lanka
 
-- **Modern UI/UX:** Built with a custom "Midnight Blue" dark theme using Tailwind CSS.
-- **Fully Responsive:** Mobile-first design that scales perfectly across tablets and desktop monitors.
-- **Interactive Elements:** Features smooth CSS transitions, hover effects, and a dynamic fanned-out image gallery for project showcases.
-- **Multi-Disciplinary Showcase:** Specifically structured to highlight projects across Web (React), Mobile (Java/Android), and Databases (SQL).
+[![Profile views](https://komarev.com/ghpvc/?username=AsithaWijerathne&color=blue)](https://github.com/AsithaWijerathne)
+[![Portfolio](https://img.shields.io/badge/Portfolio-asitha--wijerathne.vercel.app-000000?style=flat&logo=vercel&logoColor=white)](https://asitha-wijerathne.vercel.app/)
 
-## 🛠️ Tech Stack (Portfolio)
+</div>
 
-This website was built entirely from scratch using:
+* 🔭 I'm currently working on **[StudyMate](https://github.com/Dum1du/StudyMate)**, **[KineTown](https://github.com/Dum1du/kinetown)** ([Live Demo](https://kinetown.pages.dev/)), and **[BudgetBuddy](https://github.com/AsithaWijerathne/BudgetBuddy)** ([Download APK](https://github.com/AsithaWijerathne/BudgetBuddy/releases/tag/v1.0.0))
+* 🌱 I'm currently pursuing a **BSE (Reading)** at the **Open University of Sri Lanka**
+* 💬 Ask me about **React, Node.js, Express, Tailwind CSS, Java, Android Studio, and SQL**
+* 📫 How to reach me: **wijerathneasitha@gmail.com** & [linkedin.com/in/asitha-wijerathne-252b83253](https://www.linkedin.com/in/asitha-wijerathne-252b83253/)
 
-- **Framework:** [React](https://reactjs.org/) + [Vite](https://vitejs.dev/)
-- **Styling:** [Tailwind CSS](https://tailwindcss.com/)
-- **Icons:** [Lucide React](https://lucide.dev/)
-- **Deployment:** [Vercel / Netlify / GitHub Pages] ## 💻 Featured Projects Included
+<div align="center">
 
-1. **BudgetBuddy:** An offline-first Android personal finance tracker (Java, Room Database, Android SDK).
-2. **StudyMate:** A collaborative web platform for student resource sharing (React, Node.js, Firebase).
-3. **HospitalDB Manager:** A comprehensive relational database management system (MySQL, PHP).
+### Connect with me:
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/asitha-wijerathne-252b83253/)
+[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/AsithaWijerathne)
+[![Gmail](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:wijerathneasitha@gmail.com)
 
-## ⚙️ Running the Project Locally
+### Languages and Tools:
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=html,css,js,react,tailwind,vite,nodejs,express,java,androidstudio,firebase,figma,git,github&perline=7" alt="Languages and Tools" />
+</p>
 
-To get a local copy up and running, follow these simple steps:
-
-### Prerequisites
-
-Make sure you have Node.js and npm installed on your machine.
-
-### Installation
-
-1. Clone the repository:
-   ```bash
-   git clone [https://github.com/AsithaWijerathne/portfolio.git](https://github.com/AsithaWijerathne/portfolio.git)
-   ```
+</div>
