@@ -57,7 +57,6 @@ var asitha = new Developer
 | Project | Stack | Summary | Links |
 | :--- | :--- | :--- | :--- |
 | **[Subcounter](https://github.com/AsithaWijerathne/StoreBillingDesktop)** *(Active)* | `.NET 10` `Avalonia UI` `EF Core` `SQLite` | Offline-first desktop POS and inventory system with keyboard-driven checkout, multi-batch and expiry tracking, unit conversions, PIN authentication, and CSV reporting. | [First Release](https://github.com/AsithaWijerathne/StoreBillingDesktop/releases/tag/v1.1.0) |
-| **[Portfolio Web App](https://github.com/AsithaWijerathne/AsithaWijerathne)** | `React` `Tailwind` `Supabase` `EmailJS` | Interactive developer portfolio featuring `@tsparticles` backgrounds, a paginated Supabase-backed guestbook, and direct EmailJS contact workflows. | [Live](https://asitha-wijerathne.vercel.app/) |
 | **[StudyMate](https://github.com/Dum1du/StudyMate)** | `React` `Node.js` `Firebase` `Tailwind` | Collaborative student workspace with shared study resources, real-time messaging, and group scheduling. | [Code](https://github.com/Dum1du/StudyMate) |
 | **[KineTown](https://github.com/Dum1du/kinetown)** | `React` `Node.js` `API Integration` | Web application that fetches, translates, and serves Sinhala movie subtitles dynamically. | [Code](https://github.com/Dum1du/kinetown) · [Live](https://kinetown.pages.dev/) |
 | **[BudgetBuddy](https://github.com/AsithaWijerathne/BudgetBuddy)** | `Java` `Android SDK` `Room DB` | Offline-first personal finance tracker with custom accounts, monthly filtering, and full CRUD operations. | [Code](https://github.com/AsithaWijerathne/BudgetBuddy) · [APK](https://github.com/AsithaWijerathne/BudgetBuddy/releases/tag/v1.0.0) |
@@ -96,12 +95,16 @@ var asitha = new Developer
 ![Express](https://img.shields.io/badge/Express-000000?style=for-the-badge&logo=express&logoColor=white)
 
 </div>
-
 ---
 
-## `> education`
+## `> github_metrics`
 
-| Qualification | Institution | Period |
-| :--- | :--- | :--- |
-| **BSE in Software Engineering** *(Reading)* | Open University of Sri Lanka | Present |
-| **G.C.E. Advanced Level (A/L)** | St. Thomas' College | 2021 |
+<div align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=AsithaWijerathne&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0f172a&title_color=38bdf8&icon_color=2dd4bf" alt="GitHub Stats" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=AsithaWijerathne&layout=compact&theme=tokyonight&hide_border=true&bg_color=0f172a&title_color=38bdf8" alt="Top Languages" />
+</div>
+
+<div align="center">
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=AsithaWijerathne&theme=tokyonight&hide_border=true&background=0f172a&ring=2dd4bf&fire=38bdf8&currStreakLabel=f8fafc" alt="GitHub Streak" />
+</div>
+
