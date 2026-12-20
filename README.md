@@ -56,7 +56,7 @@ var asitha = new Developer
 
 | Project | Stack | Summary | Links |
 | :--- | :--- | :--- | :--- |
-| **[Subcounter](https://github.com/AsithaWijerathne/StoreBillingDesktop)** *(Active)* | `.NET 10` `Avalonia UI` `EF Core` `SQLite` | Offline-first desktop POS and inventory system with keyboard-driven checkout, multi-batch and expiry tracking, unit conversions, PIN authentication, and CSV reporting. | [First Release](https://github.com/AsithaWijerathne/StoreBillingDesktop/releases/tag/v1.1.0) |
+| **[Subcounter](https://github.com/AsithaWijerathne/SubCounter)** *(Active)* | `.NET 10` `Avalonia UI` `EF Core` `SQLite` | Offline-first desktop POS and inventory system with keyboard-driven checkout, multi-batch and expiry tracking, unit conversions, PIN authentication, and CSV reporting. | [First Release](https://github.com/AsithaWijerathne/StoreBillingDesktop/releases/tag/v1.1.0) |
 | **[StudyMate](https://github.com/Dum1du/StudyMate)** | `React` `Node.js` `Firebase` `Tailwind` | Collaborative student workspace with shared study resources, real-time messaging, and group scheduling. | [Code](https://github.com/Dum1du/StudyMate) |
 | **[KineTown](https://github.com/Dum1du/kinetown)** | `React` `Node.js` `API Integration` | Web application that fetches, translates, and serves Sinhala movie subtitles dynamically. | [Code](https://github.com/Dum1du/kinetown) · [Live](https://kinetown.pages.dev/) |
 | **[BudgetBuddy](https://github.com/AsithaWijerathne/BudgetBuddy)** | `Java` `Android SDK` `Room DB` | Offline-first personal finance tracker with custom accounts, monthly filtering, and full CRUD operations. | [Code](https://github.com/AsithaWijerathne/BudgetBuddy) · [APK](https://github.com/AsithaWijerathne/BudgetBuddy/releases/tag/v1.0.0) |
