@@ -19,9 +19,10 @@ This website was built entirely from scratch using:
 - **Icons:** [Lucide React](https://lucide.dev/)
 - **Deployment:** [Vercel / Netlify / GitHub Pages] ## 💻 Featured Projects Included
 
-1. **BudgetBuddy:** An offline-first Android personal finance tracker (Java, Room Database, Android SDK).
-2. **StudyMate:** A collaborative web platform for student resource sharing (React, Node.js, Firebase).
-3. **HospitalDB Manager:** A comprehensive relational database management system (MySQL, PHP).
+1. **StudyMate:** A collaborative web platform for student resource sharing (React, Node.js, Firebase).
+2. **KineTown:** A collaborative web platform for fetching and translating Sinhala movie subtitles (React, Node.js).
+3. **BudgetBuddy:** An offline-first Android personal finance tracker (Java, Room Database, Android SDK).
+4. **SubCounter:** An offline-first desktop Point of Sale (POS) and inventory management application (.NET 10, Avalonia UI, EF Core, SQLite).
 
 ## ⚙️ Running the Project Locally
 

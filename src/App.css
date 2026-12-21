@@ -6,17 +6,124 @@
   --color-slate-800: #1e293b;
   --color-blue-600: #2563eb;
   --color-blue-500: #3b82f6;
+  --font-sans: "Inter", system-ui, -apple-system, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
 }
 
 body {
   background-color: var(--color-slate-950);
   color: #f8fafc;
   overflow-x: hidden;
+  font-family: var(--font-sans);
+  -webkit-font-smoothing: antialiased;
 }
 
-/* Smooth scrolling for anchor links */
+/* Smooth scrolling with fixed-navbar offset */
 html {
   scroll-behavior: smooth;
+  scroll-padding-top: 5.5rem;
+}
+
+/* Subtle custom scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: #020617;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #1e293b;
+  border-radius: 9999px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #334155;
+}
+
+/* 3D Perspective & Depth Utilities */
+.perspective-1000 {
+  perspective: 1000px;
+}
+
+.preserve-3d {
+  transform-style: preserve-3d;
+}
+
+.pop-z-sm {
+  transform: translateZ(20px);
+}
+
+.pop-z-md {
+  transform: translateZ(36px);
+}
+
+/* Scroll Reveal Animations */
+.reveal-base {
+  opacity: 0;
+  will-change: transform, opacity;
+  transition:
+    opacity 0.7s cubic-bezier(0.22, 1, 0.36, 1),
+    transform 0.75s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.reveal-3d {
+  transform: perspective(1000px) translateY(38px) rotateX(10deg) scale(0.95);
+}
+
+.reveal-pop {
+  transform: translateY(28px) scale(0.92);
+}
+
+.reveal-base.is-visible {
+  opacity: 1;
+  transform: perspective(1000px) translateY(0) rotateX(0deg) scale(1);
+}
+
+/* Floating 3D Ambient Shapes */
+@keyframes float3d {
+  0% {
+    transform: perspective(800px) translateY(0px) rotateX(12deg) rotateY(-12deg) rotateZ(0deg);
+  }
+  50% {
+    transform: perspective(800px) translateY(-16px) rotateX(-8deg) rotateY(16deg) rotateZ(6deg);
+  }
+  100% {
+    transform: perspective(800px) translateY(0px) rotateX(12deg) rotateY(-12deg) rotateZ(0deg);
+  }
+}
+
+@keyframes floatSlow {
+  0%,
+  100% {
+    transform: translateY(0px) rotate(0deg);
+  }
+  50% {
+    transform: translateY(-12px) rotate(4deg);
+  }
+}
+
+.animate-float-3d {
+  animation: float3d 8s ease-in-out infinite;
+}
+
+.animate-float-slow {
+  animation: floatSlow 6s ease-in-out infinite;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .reveal-base,
+  .reveal-3d,
+  .reveal-pop {
+    opacity: 1;
+    transform: none;
+    transition: none;
+  }
+  .animate-float-3d,
+  .animate-float-slow {
+    animation: none;
+  }
 }
 
 @keyframes blob {
